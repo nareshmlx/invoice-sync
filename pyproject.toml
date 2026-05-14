@@ -1,0 +1,15 @@
+[project]
+name = "myscripts"
+version = "0.1.0"
+description = "Sync food delivery invoices from Gmail to Google Drive"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "google-api-python-client",
+    "google-auth-httplib2",
+    "google-auth-oauthlib",
+    "python-dotenv",
+]
+
+[project.scripts]
+sync-invoices = "invoice_sync:main"
